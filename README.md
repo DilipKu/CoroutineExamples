@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# CoroutineExamples
-Coroutine various use cases cover with example 
-=======
 <img src=https://raw.githubusercontent.com/amitshekhariitbhu/Learn-Kotlin-Coroutines/main/assets/learn-kotlin-coroutines.png >
 
 # Learn Kotlin Coroutines by real examples for Android
@@ -251,4 +247,17 @@ Now we have understood what exactly Coroutines are.
 ### Contributing to Learn Kotlin Coroutines
 
 Just make pull request. You are in!
->>>>>>> 0cf585f (Add examples)
+
+
+Thanks
+
+[**Amit Shekhar**](https://amitshekhar.me)
+
+You can connect with me on:
+
+- [Twitter](https://twitter.com/amitiitbhu)
+- [LinkedIn](https://www.linkedin.com/in/amit-shekhar-iitbhu)
+- [GitHub](https://github.com/amitshekhariitbhu)
+- [Facebook](https://www.facebook.com/amit.shekhar.iitbhu)
+
+[**Read all of my blogs here.**](https://amitshekhar.me/blog)
