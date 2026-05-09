@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace "me.amitshekhar.learn.kotlin.coroutines"
+    namespace "com.dilipkrgupta.learn.kotlin.coroutines"
     compileSdk 36
 
     defaultConfig {
-        applicationId "me.amitshekhar.learn.kotlin.coroutines"
+        applicationId "com.dilipkrgupta.learn.kotlin.coroutines"
         minSdk 24
         targetSdk 35
         versionCode 1
