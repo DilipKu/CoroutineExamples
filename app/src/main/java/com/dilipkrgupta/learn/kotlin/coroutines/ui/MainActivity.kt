@@ -2,6 +2,7 @@ package com.dilipkrgupta.learn.kotlin.coroutines.ui
 
 import android.content.Intent
 import android.os.Bundle
+import android.view.View
 import androidx.appcompat.app.AppCompatActivity
 import com.dilipkrgupta.learn.kotlin.coroutines.R
 import com.dilipkrgupta.learn.kotlin.coroutines.ui.basic.BasicActivity
@@ -23,46 +24,46 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
     }
 
-    fun startSingleNetworkCallActivity() =
+    fun startSingleNetworkCallActivity(view: View) =
         startActivity(Intent(this@MainActivity, SingleNetworkCallActivity::class.java))
 
 
-    fun startSeriesNetworkCallsActivity() =
+    fun startSeriesNetworkCallsActivity(view: View) =
         startActivity(Intent(this@MainActivity, SeriesNetworkCallsActivity::class.java))
 
 
-    fun startParallelNetworkCallsActivity() =
+    fun startParallelNetworkCallsActivity(view: View) =
         startActivity(Intent(this@MainActivity, ParallelNetworkCallsActivity::class.java))
 
-    fun startRoomDatabaseActivity() =
+    fun startRoomDatabaseActivity(view: View) =
         startActivity(Intent(this@MainActivity, RoomDBActivity::class.java))
 
 
-    fun startTimeoutActivity() =
+    fun startTimeoutActivity(view: View) =
         startActivity(Intent(this@MainActivity, TimeoutActivity::class.java))
 
 
-    fun startTryCatchActivity() =
+    fun startTryCatchActivity(view: View) =
         startActivity(Intent(this@MainActivity, TryCatchActivity::class.java))
 
 
-    fun startExceptionHandlerActivity() =
+    fun startExceptionHandlerActivity(view: View) =
         startActivity(Intent(this@MainActivity, ExceptionHandlerActivity::class.java))
 
 
-    fun startIgnoreErrorAndContinueActivity() =
+    fun startIgnoreErrorAndContinueActivity(view: View) =
         startActivity(Intent(this@MainActivity, IgnoreErrorAndContinueActivity::class.java))
 
 
-    fun startLongRunningTaskActivity() =
+    fun startLongRunningTaskActivity(view: View) =
         startActivity(Intent(this@MainActivity, LongRunningTaskActivity::class.java))
 
 
-    fun startTwoLongRunningTasksActivity() =
+    fun startTwoLongRunningTasksActivity(view: View) =
         startActivity(Intent(this@MainActivity, TwoLongRunningTasksActivity::class.java))
 
 
-    fun startBasicActivity() =
+    fun startBasicActivity(view: View) =
         startActivity(Intent(this@MainActivity, BasicActivity::class.java))
 
 
